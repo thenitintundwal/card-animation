@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+
+
+.intro-cards, .outro-cards{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.card{
+    position: absolute;
+    width: 100px;
+    height: 138.09px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transform-style: preserve-3d;
+    will-change: transform;
+    padding: 0.75rem;
+}
+
+.outro-cards .card:nth-child(2),
+.outro-cards .card:nth-child(3){
+    transform-origin: right bottom;
+}
+
+.outro-cards .card:nth-child(4),
+.outro-cards .card:nth-child(5){
+    transform-origin: left bottom;
+}
+
+.card-front{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+}
+
+.card-back{
+    position: absolute;
+    width: 100px;
+    height: 138.09px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transform-style: preserve-3d;
+    will-change: transform;
+    padding: 0.75rem;
+    backface-visibility: hidden;
+}
+
+.card-front{
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem;
+    background-color: #fbf7f4;
+    color: #0e0e0e;
+    transform: rotateY(180deg);
+}
+
+.card{
+    transform: translate(-50%, -50%) scale(0);
+}
